@@ -2,7 +2,7 @@
 
 Public, version-aware Paper configuration for the Zynex24 Minecraft network.
 
-This repository contains no credentials, tokens, or forwarding secrets. The shared forwarding secret is injected at runtime by the protected `PAPER_VELOCITY_SECRET` environment variable on each Paper backend.
+This repository contains no credentials, tokens, or forwarding secrets. The shared forwarding secret is injected at runtime through the protected `CFG_FORWARDING_SECRET` environment variable on each Paper backend. This matches the `itzg/minecraft-server` `CFG_` configuration substitution prefix.
 
 ## Supported versions
 
