@@ -2,4 +2,4 @@ proxies:
   velocity:
     enabled: true
     online-mode: true
-    secret: '${PAPER_VELOCITY_SECRET}'
+    secret: '${CFG_FORWARDING_SECRET}'
